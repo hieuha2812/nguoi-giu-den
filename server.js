@@ -15,16 +15,16 @@ wss.on('connection',(w,q)=>{
  const o=q.headers.origin;try{if(o&&new URL(o).host!==q.headers.host)return w.close(1008)}catch{return w.close(1008)}
  if(P.size>=MAX)return w.close(1013);
  const c={id:String(no++).padStart(8,'0'),w,p:null,ch:false,key:'',n:0,t:Date.now(),live:true};P.set(c.id,c);
- send(w,JSON.stringify({t:'me',id:c.id}));send(w,JSON.stringify({t:'u',l:[...P.values()].filter(a=>a.p).map(a=>[a.id,a.p])}));
+ send(w,JSON.stringify({t:'me',id:c.id}));send(w,JSON.stringify({t:'u',l:[...P.values()].filter(a=>a.p).map(a=>[a.id,a.p,a.u])}));
  w.on('pong',()=>c.live=true);w.on('error',()=>{});
  w.on('message',d=>{const t=Date.now();if(t-c.t>1000){c.t=t;c.n=0}if(++c.n>40)return c.n>400&&w.terminate();
   let m;try{m=JSON.parse(d)}catch{return}if(!m||typeof m!=='object')return;
-  if(m.t==='hi'&&!c.key&&/^[0-9a-f]{32}$/.test(m.k)){c.key=crypto.createHash('sha256').update(m.k).digest('hex').slice(0,24);send(w,board(c.key))}
+  if(m.t==='hi'&&!c.key&&/^[0-9a-f]{32}$/.test(m.k)){c.key=crypto.createHash('sha256').update(m.k).digest('hex').slice(0,24);/* mã công khai để kết bạn, không suy ngược ra khóa */c.u=crypto.createHash('sha256').update('ban'+c.key).digest('hex').slice(0,16);send(w,JSON.stringify({t:'me',id:c.id,u:c.u}));send(w,board(c.key))}
   else if(m.t==='p'&&m.p&&typeof m.p==='object'&&!Array.isArray(m.p)){c.p=m.p;c.ch=true}
   else if(m.t==='r'&&c.key&&m.r){const n=String(m.r.n??'').trim().slice(0,14);if(!n||!rank[c.key]&&Object.keys(rank).length>=5000)return;rank[c.key]={n,c:int(m.r.c,2),l:int(m.r.l,999),tw:int(m.r.tw,9999),dw:int(m.r.dw,1e6),dg:int(m.r.dg,2e4),h:String(m.r.h??'').trim().slice(0,14),hw:int(m.r.hw,1e6),hp:int(m.r.hp,1500)};dirty=true}});
  w.on('close',()=>{P.delete(c.id);const s=JSON.stringify({t:'x',id:c.id});P.forEach(a=>send(a.w,s))})});
 /* 10 lần mỗi giây, chỉ gửi người vừa đổi trạng thái */
-setInterval(()=>{const l=[...P.values()].filter(a=>a.ch).map(a=>(a.ch=false,[a.id,a.p]));if(l.length){const s=JSON.stringify({t:'u',l});P.forEach(a=>send(a.w,s))}},100);
+setInterval(()=>{const l=[...P.values()].filter(a=>a.ch).map(a=>(a.ch=false,[a.id,a.p,a.u]));if(l.length){const s=JSON.stringify({t:'u',l});P.forEach(a=>send(a.w,s))}},100);
 setInterval(()=>P.forEach(a=>{if(!a.live)return a.w.terminate();a.live=false;a.w.ping()}),30000);
 let lb='';setInterval(()=>{flush();const s=JSON.stringify(rank);if(s!==lb){lb=s;P.forEach(a=>send(a.w,board(a.key)))}},+process.env.RANK_MS||10000);
 for(const s of['SIGINT','SIGTERM'])process.on(s,()=>{flush();process.exit(0)});
