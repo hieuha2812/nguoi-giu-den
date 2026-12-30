@@ -33,6 +33,7 @@ Mang nhân vật từ bản khác sang: Cài đặt → Mã bản lưu, chép �
 | `PORT` | Cổng | 3000 |
 | `DATA_DIR` | Thư mục giữ `rank.json`, cần là ổ đĩa không bị xóa khi khởi động lại | thư mục game |
 | `MAX_PLAYERS` | Số người tối đa cùng lúc | 200 |
+| `NAP_KEY` | Khóa bí mật để mở quầy Kim Đăng, ít nhất 16 ký tự | không đặt thì quầy đóng |
 
 ## Nhịp cày theo cấp
 
@@ -96,6 +97,17 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 
 **Nút Cắm cờ** nằm cạnh nút Trò chuyện khi bạn ra vùng hoang (từ cấp 20). **Bảng xếp hạng** ở trang Online có thêm Cờ chiến, Đại Hội và Phường.
 
+## Kim Đăng: tiền phải nạp mới có
+
+Quầy của Cô Út Kim Hoàn ở cuối Làng Bến Đèn chỉ nhận Kim Đăng. Đánh quái không rơi loại tiền này. Hàng gồm hai cải trang, một đôi cánh và túi bùa.
+
+1. Đặt biến môi trường `NAP_KEY` trên máy chủ, ít nhất 16 ký tự, ví dụ lấy từ lệnh `openssl rand -hex 24`. Trên Render: mở dịch vụ, mục Environment, thêm biến rồi lưu. Không gửi khóa cho ai, không ghi vào mã nguồn.
+2. Người chơi đọc mã người chơi ở quầy, dạng `AB12-CD34`, gửi cho bạn.
+3. Bạn mở `/nap` trên địa chỉ game, nhập khóa, mã người chơi và số Kim Đăng, rồi gửi mã nạp nhận được cho họ. Mã chỉ dùng cho đúng người đó, một lần, trong 3 ngày.
+
+Game không nối cổng thanh toán nào. Việc thu tiền nằm ngoài game và do bạn tự lo, kể cả giấy phép phát hành nếu thu tiền thật.
+Máy chủ giữ số dư trong `online.json`. Khi đĩa bị xóa, số dư được phục hồi từ biên nhận có chữ ký ở máy người chơi. Ai xóa dữ liệu trình duyệt, hoặc khôi phục lại biên nhận cũ, có thể làm số dư sai lệch sau khi máy chủ mất đĩa. Muốn thu tiền thật thì cần ổ đĩa bền hoặc cơ sở dữ liệu. Đổi `NAP_KEY` làm mọi mã và biên nhận cũ mất hiệu lực.
+
 ## Giới hạn cần biết
 
 - Sát thương và cấp do máy người chơi tự báo, máy chủ chỉ chặn giá trị vô lý. Hợp để chơi với bạn bè, chưa chống được gian lận.
@@ -106,5 +118,8 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 ## Có gì trong game
 
 - Sáu phái: Gió, Đá, Lửa, Nước, Tre, Sấm. Mỗi phái có làng, vũ khí, bộ chiêu và tuyến truyện riêng.
-- Nút **Tự làm** ở khung nhiệm vụ: nhân vật tự đi tới nơi, tự đánh, xong thì về trả rồi nhận việc kế. Bấm lần nữa để dừng.
 - Nút **Chỉ đường**: mũi tên chỉ tới chỗ cần tới. Trong trang Nhiệm vụ có thể đổi sang theo tuyến phái.
+- Bốn quầy mới ở Làng Bến Đèn: Cô Hàng Xén bán bánh, dầu và bùa; Cậu Thợ May bán trang phục học trò; Bác Lò Rèn Dạo bán đồ đúng cấp; Cô Út Kim Hoàn nhận Kim Đăng.
+- Mỗi phái có thêm hai chiêu ở cấp 60 và 160.
+- Hợp Đèn đổi hẳn dáng nhân vật, màu theo phái của học trò. Người chơi khác cũng thấy.
+- Cài đặt có mục Giữ nhịp 30 hình mỗi giây cho máy yếu.
