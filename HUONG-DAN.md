@@ -34,17 +34,19 @@ Mang nhân vật từ bản khác sang: Cài đặt → Mã bản lưu, chép �
 | `DATA_DIR` | Thư mục giữ `rank.json`, cần là ổ đĩa không bị xóa khi khởi động lại | thư mục game |
 | `MAX_PLAYERS` | Số người tối đa cùng lúc | 200 |
 
-## Độ khó theo cấp
+## Nhịp cày theo cấp
 
-| Cấp của vùng | Chặng |
-|---|---|
-| 1–10 | Dễ |
-| 10–50 | Vừa sức |
-| 50–100 | Khó |
-| 100–150 | Cực khó |
-| 150–200 | Rất rất khó, quái ba vùng cuối lớn theo bạn tới cấp 200 |
+Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đúng cấp gục nhanh và hồi lại sau khoảng 4–5 giây; càng lên cao càng cần nhiều con để lên cấp.
 
-Độ khó Dễ, Thường, Khó, Ác mộng trong Cài đặt vẫn nhân thêm lên các chặng này. Nút Menu mở Mục lục; vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
+| Cấp | Vùng | Số quái cần để lên một cấp (ước lượng) |
+|---|---|---|
+| 1–10 | Tân thủ | dưới 15 |
+| 10–50 | Luyện công | 10–45 |
+| 50–100 | Cao thủ | 45–85 |
+| 100–150 | Tông sư | 85–170 |
+| 150–200 | Truyền thuyết | 170–260 |
+
+Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện chính. Rương nằm cả trên các bệ tầng cao: nhảy đôi để leo, máy quay sẽ dâng theo. Nút Menu mở Mục lục; vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
 
 ## Giới hạn cần biết
 
