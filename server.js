@@ -21,7 +21,7 @@ wss.on('connection',(w,q)=>{
   let m;try{m=JSON.parse(d)}catch{return}if(!m||typeof m!=='object')return;
   if(m.t==='hi'&&!c.key&&/^[0-9a-f]{32}$/.test(m.k)){c.key=crypto.createHash('sha256').update(m.k).digest('hex').slice(0,24);/* mã công khai để kết bạn, không suy ngược ra khóa */c.u=crypto.createHash('sha256').update('ban'+c.key).digest('hex').slice(0,16);send(w,JSON.stringify({t:'me',id:c.id,u:c.u}));send(w,board(c.key))}
   else if(m.t==='p'&&m.p&&typeof m.p==='object'&&!Array.isArray(m.p)){c.p=m.p;c.ch=true}
-  else if(m.t==='r'&&c.key&&m.r){const n=String(m.r.n??'').trim().slice(0,14);if(!n||!rank[c.key]&&Object.keys(rank).length>=5000)return;rank[c.key]={n,c:int(m.r.c,2),l:int(m.r.l,999),tw:int(m.r.tw,9999),dw:int(m.r.dw,1e6),dg:int(m.r.dg,2e4),h:String(m.r.h??'').trim().slice(0,14),hw:int(m.r.hw,1e6),hp:int(m.r.hp,1500)};dirty=true}});
+  else if(m.t==='r'&&c.key&&m.r){const n=String(m.r.n??'').trim().slice(0,14);if(!n||!rank[c.key]&&Object.keys(rank).length>=5000)return;rank[c.key]={n,c:int(m.r.c,5),l:int(m.r.l,999),tw:int(m.r.tw,9999),dw:int(m.r.dw,1e6),dg:int(m.r.dg,2e4),h:String(m.r.h??'').trim().slice(0,14),hw:int(m.r.hw,1e6),hp:int(m.r.hp,1500)};dirty=true}});
  w.on('close',()=>{P.delete(c.id);const s=JSON.stringify({t:'x',id:c.id});P.forEach(a=>send(a.w,s))})});
 /* 10 lần mỗi giây, chỉ gửi người vừa đổi trạng thái */
 setInterval(()=>{const l=[...P.values()].filter(a=>a.ch).map(a=>(a.ch=false,[a.id,a.p,a.u]));if(l.length){const s=JSON.stringify({t:'u',l});P.forEach(a=>send(a.w,s))}},100);

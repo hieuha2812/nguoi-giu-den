@@ -51,3 +51,9 @@ Mang nhân vật từ bản khác sang: Cài đặt → Mã bản lưu, chép �
 - Sát thương và cấp do máy người chơi tự báo, máy chủ chỉ chặn giá trị vô lý. Hợp để chơi với bạn bè, chưa chống được gian lận.
 - Trên máy chủ riêng, tiến trình lưu trong trình duyệt của từng người. Muốn đổi máy thì dùng Mã bản lưu trong Cài đặt.
 - Người chơi thấy tên và lời nhắn của nhau. Chưa có bộ lọc từ ngữ, chỉ có nút Ẩn lời.
+
+## Có gì trong game
+
+- Sáu phái: Gió, Đá, Lửa, Nước, Tre, Sấm. Mỗi phái có làng, vũ khí, bộ chiêu và tuyến truyện riêng.
+- Nút **Tự làm** ở khung nhiệm vụ: nhân vật tự đi tới nơi, tự đánh, xong thì về trả rồi nhận việc kế. Bấm lần nữa để dừng.
+- Nút **Chỉ đường**: mũi tên chỉ tới chỗ cần tới. Trong trang Nhiệm vụ có thể đổi sang theo tuyến phái.
