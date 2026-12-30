@@ -46,6 +46,10 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 | 100–150 | Tông sư | 85–170 |
 | 150–200 | Truyền thuyết | 170–260 |
 
+**Sau cấp 200:** ba vùng cuối (Bãi Đất Sét, Xóm Lò Gốm, Lò Bầu) lớn theo bạn, không có trần, đồ rơi ở đó cũng lên theo. Mỗi cấp trên 200 cho một ngọn đèn để thắp lên Cây Đèn (Menu → Nhân vật → Cây Đèn); thu lại miễn phí lúc nào cũng được.
+
+**Thủ lĩnh:** hạ đủ 40 quái ở một vùng hoang thì con đầu đàn ra mặt. Nó giậm đất thành ba vạch báo, né ra là không sao. Hạ được thì có tinh hoa, sao và ít nhất hai món đồ tốt.
+
 Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện chính. Rương nằm cả trên các bệ tầng cao: nhảy đôi để leo, máy quay sẽ dâng theo. Nút Menu mở Mục lục; vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
 
 ## Giới hạn cần biết
