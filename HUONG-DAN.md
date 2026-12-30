@@ -68,6 +68,10 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 - Chiêu mở ở cấp 20, 50, 80, 150. Ba chiêu sau đổi được bằng 20 tinh hoa.
 - **Hợp Đèn** (trò cấp 30, phím O hoặc nút Hợp): trò nhập vào bạn, tăng sức đánh và máu trong 60 giây. Gom 20 mảnh Khuyên Đèn từ trùm thì không giới hạn thời gian.
 - **Kén Đèn** rơi từ trùm, ấp 3 giờ thì trò lên bậc Sáng Dạ rồi Đèn Trời.
+- **Tháp Học Trò:** trò tự lên đài 100 tầng, bạn đứng ngoài cổ vũ ba lần mỗi trận. Qua tầng nào lần đầu thì có thưởng tầng đó.
+- **Đấu trò:** cho trò thi tài với học trò của người chơi đang ở cùng vùng. Đấu cho vui, không mất gì.
+- **Thân thiết:** mười bậc, mỗi bậc trò mạnh thêm 1%. Tăng khi cho ăn, cùng hạ trùm, thắng ở tháp và xoa đầu mỗi ngày.
+- Trò ở nhà thì học nhanh gấp 1,6 lần.
 
 ## Giới hạn cần biết
 
