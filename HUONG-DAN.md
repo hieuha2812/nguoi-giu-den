@@ -92,6 +92,10 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 
 **Cây Quả Đèn** (Menu → Trang bị): ra quả theo giờ thật, kể cả lúc không chơi. Mỗi quả cho một bánh nếp và một bình dầu. Bón cây bằng xu để ra nhanh và giữ được nhiều hơn.
 
+**Đại Hội Đèn** (Hoạt động): nửa giờ một giải 16 võ sĩ, từ cấp 20. Ghi danh rồi cứ chơi tiếp, tới giờ máy chủ xếp cặp, thiếu người thì thêm võ sĩ máy. Bấm vào từng cặp để xem lại trận. Mỗi ngày nhận tối đa 10 lần thưởng. Máy chủ ngủ hay khởi động lại thì danh sách ghi danh mất, phải ghi lại.
+
+**Nút Cắm cờ** nằm cạnh nút Trò chuyện khi bạn ra vùng hoang (từ cấp 20). **Bảng xếp hạng** ở trang Online có thêm Cờ chiến, Đại Hội và Phường.
+
 ## Giới hạn cần biết
 
 - Sát thương và cấp do máy người chơi tự báo, máy chủ chỉ chặn giá trị vô lý. Hợp để chơi với bạn bè, chưa chống được gian lận.
