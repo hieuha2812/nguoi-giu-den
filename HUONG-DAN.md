@@ -50,6 +50,8 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 
 **Thủ lĩnh:** hạ đủ 40 quái ở một vùng hoang thì con đầu đàn ra mặt. Nó giậm đất thành ba vạch báo, né ra là không sao. Hạ được thì có tinh hoa, sao và ít nhất hai món đồ tốt.
 
+**Thương nhân ẩn:** có bốn người bán đồ quý và cải trang VIP, chỉ nhận Đồng Điếu (rơi từ quái phát sáng, thủ lĩnh, trùm và rương). Bà Hàng Nước dọn quán lúc đêm xuống; Lái Buôn Ghe Ma mỗi giờ đổi một vùng, đứng trên bệ cao nhất; Ông Lão Gốc Đa hiện ra khi chuỗi hạ quái đạt 100; Cậu Ấm Rơi Đèn tới khi bạn mở hết rương trong vùng. Gợi ý nằm ở Menu, Hoạt động, Tin đồn.
+
 **Chuỗi hạ quái:** hạ liên tục, mỗi con cách nhau không quá 10 giây, thì chuỗi dài ra. Các mốc 10, 25, 50, 100, 200, 400 con cho kinh nghiệm và xu tăng dần từ 5% lên 30%, kèm sao. Về làng thì chuỗi được giữ nguyên.
 
 **Thẻ đồ tốt hơn:** nhặt được món mạnh hơn món đang mặc thì hiện thẻ có nút Mặc. Bật Tự đeo trong túi đồ thì không hỏi nữa.
