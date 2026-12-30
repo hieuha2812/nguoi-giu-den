@@ -50,6 +50,12 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 
 **Thủ lĩnh:** hạ đủ 40 quái ở một vùng hoang thì con đầu đàn ra mặt. Nó giậm đất thành ba vạch báo, né ra là không sao. Hạ được thì có tinh hoa, sao và ít nhất hai món đồ tốt.
 
+**Chuỗi hạ quái:** hạ liên tục, mỗi con cách nhau không quá 10 giây, thì chuỗi dài ra. Các mốc 10, 25, 50, 100, 200, 400 con cho kinh nghiệm và xu tăng dần từ 5% lên 30%, kèm sao. Về làng thì chuỗi được giữ nguyên.
+
+**Thẻ đồ tốt hơn:** nhặt được món mạnh hơn món đang mặc thì hiện thẻ có nút Mặc. Bật Tự đeo trong túi đồ thì không hỏi nữa.
+
+**Thẻ quái:** 75 loài, mỗi loài một thẻ (Menu → Trang bị → Thẻ quái). Gom 1, 4, 10 thẻ cùng loài thì được 1, 2, 3 sao, mỗi sao cộng một chỉ số nhỏ. Hạ 220 con mà chưa rơi thì con đó chắc chắn rơi.
+
 Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện chính. Rương nằm cả trên các bệ tầng cao: nhảy đôi để leo, máy quay sẽ dâng theo. Nút Menu mở Mục lục; vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
 
 ## Giới hạn cần biết
