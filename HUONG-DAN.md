@@ -73,10 +73,30 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 - **Thân thiết:** mười bậc, mỗi bậc trò mạnh thêm 1%. Tăng khi cho ăn, cùng hạ trùm, thắng ở tháp và xoa đầu mỗi ngày.
 - Trò ở nhà thì học nhanh gấp 1,6 lần.
 
+**Sức mạnh, đổi khu, trùm lang thang, điều ước:**
+- **Sức mạnh** ở góc trái là tổng kinh nghiệm cả đời.
+- **Đổi khu:** mỗi vùng có 5 khu, đổi ở đầu trang Bản đồ. Chỉ thấy người chơi cùng khu.
+- **Trùm lang thang** (từ cấp 10): mười phút một con, ở lại tám phút. Bấm dòng báo ở góc phải để bay tới. Người có cùng các vùng đã mở và gần cấp nhau sẽ được báo cùng một chỗ. Ai đứng cùng khu thì đánh chung một con, góp từ 2% máu trở lên là có thưởng.
+- **Đài Cao** (từ cấp 20): đấu xếp hạng từ 1000 lên 1, mỗi ngày 10 trận, thưởng theo hạng mỗi ngày. Đối thủ do máy dựng.
+- **Bảy Giọt Sáng:** gom đủ bảy màu rồi mở Hoạt động, mục Ước nguyện, xin Ông Trăng một trong năm điều. Ba giọt thừa đổi được một giọt thiếu.
+- **Bừng Đèn** (từ cấp 40, phím B): biến hình 40 giây, tăng 15%, 22% hoặc 30% sức đánh và máu theo bậc cấp 40, 100, 180.
+- **Nét vẽ tay, chibi tách bộ phận**: đầu, thân, lưng, tay, chân, vũ khí là các tờ hình rời ghép quanh khớp, nên chạy nhảy mượt hơn. Kiểu hạt vuông **Nét điểm ảnh** nay tắt sẵn, ai thích thì bật lại ở Cài đặt.
+- **Mục phụ trong menu** cũng bật tắt ở Cài đặt. Vườn, bếp, đua ghe, ô ăn quan, nặn gốm, đố đèn, nhà, sổ tay... đang ẩn, dữ liệu vẫn còn nguyên.
+
+**Phường, chợ ký gửi, cờ chiến** (Menu → Cộng đồng, cần máy chủ chơi chung):
+- **Phường:** lập phường hết 20.000 xu, tối đa 30 người, người khác gửi đơn thì phường trưởng duyệt. Mỗi công góp giá 1.000 xu, mỗi ngày 50 công. Có mười bậc, mỗi bậc thêm 1% kinh nghiệm và xu từ quái. Hạ quái chung theo tuần thì có thưởng.
+- **Trùm phường:** mỗi ngày một con, mỗi người đánh ba lượt, máu trùm trừ chung cho cả phường. Góp từ 20 điểm thì được thưởng khi trùm gục.
+- **Kênh nhắn:** nút Chung / Phường cạnh ô chat để đổi kênh.
+- **Chợ ký gửi:** gửi tối đa 6 món, tự đặt giá bằng xu, chợ giữ 5%. Ba ngày không ai mua thì món về lại túi. Bán được lúc bạn vắng mặt thì lần vào sau nhận xu.
+- **Cờ chiến** (cấp 20, ở trang Online): cắm cờ thì đánh nhau được ở vùng hoang với người cũng cắm cờ, lệch không quá 40 cấp. Cùng phường hoặc cùng tổ không trúng đòn nhau. Thua không mất gì.
+
+**Cây Quả Đèn** (Menu → Trang bị): ra quả theo giờ thật, kể cả lúc không chơi. Mỗi quả cho một bánh nếp và một bình dầu. Bón cây bằng xu để ra nhanh và giữ được nhiều hơn.
+
 ## Giới hạn cần biết
 
 - Sát thương và cấp do máy người chơi tự báo, máy chủ chỉ chặn giá trị vô lý. Hợp để chơi với bạn bè, chưa chống được gian lận.
 - Trên máy chủ riêng, tiến trình lưu trong trình duyệt của từng người. Muốn đổi máy thì dùng Mã bản lưu trong Cài đặt.
+- Phường và chợ lưu ở `online.json` trong `DATA_DIR`. Trên gói Render miễn phí, tệp này mất khi máy chủ khởi động lại: phường tự dựng lại khi có thành viên cũ vào, món đang gửi tự rao lại khi người bán vào. Nếu món bán xong mà người bán chưa kịp vào nhận xu thì người bán được trả lại món thay vì xu.
 - Người chơi thấy tên và lời nhắn của nhau. Chưa có bộ lọc từ ngữ, chỉ có nút Ẩn lời.
 
 ## Có gì trong game
