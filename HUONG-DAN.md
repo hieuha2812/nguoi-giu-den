@@ -34,6 +34,18 @@ Mang nhân vật từ bản khác sang: Cài đặt → Mã bản lưu, chép �
 | `DATA_DIR` | Thư mục giữ `rank.json`, cần là ổ đĩa không bị xóa khi khởi động lại | thư mục game |
 | `MAX_PLAYERS` | Số người tối đa cùng lúc | 200 |
 
+## Độ khó theo cấp
+
+| Cấp của vùng | Chặng |
+|---|---|
+| 1–10 | Dễ |
+| 10–50 | Vừa sức |
+| 50–100 | Khó |
+| 100–150 | Cực khó |
+| 150–200 | Rất rất khó, quái ba vùng cuối lớn theo bạn tới cấp 200 |
+
+Độ khó Dễ, Thường, Khó, Ác mộng trong Cài đặt vẫn nhân thêm lên các chặng này. Nút Menu mở Mục lục; vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
+
 ## Giới hạn cần biết
 
 - Sát thương và cấp do máy người chơi tự báo, máy chủ chỉ chặn giá trị vô lý. Hợp để chơi với bạn bè, chưa chống được gian lận.
