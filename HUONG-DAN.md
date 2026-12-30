@@ -4,7 +4,7 @@ Game chạy theo ba cách từ cùng một file `index.html`:
 
 - **Ngoại tuyến:** mở thẳng `index.html` bằng trình duyệt.
 - **Bản web trên Claude:** chỉ gặp nhau khi được mời đích danh bằng email và đã đăng nhập Claude. Người mở bằng link công khai chơi một mình.
-- **Máy chủ riêng:** ai có đường dẫn cũng chơi được, không cần tài khoản.
+- **Bản chơi chung:** https://nguoi-giu-den.onrender.com, ai có đường dẫn cũng chơi được, không cần tài khoản.
 
 ## Chạy máy chủ
 
@@ -21,19 +21,12 @@ Mở http://localhost:3000. Cửa sổ lệnh cũng in ra địa chỉ dạng `h
 Dùng nơi chạy được tiến trình Node lâu dài và hỗ trợ WebSocket. Nơi chỉ chứa trang tĩnh sẽ không chạy được phần online.
 Lệnh cài là `npm install`, lệnh chạy là `npm start`. Bật HTTPS.
 
-### Miễn phí với Render
+### Bản đang chạy trên Render
 
-Render lấy mã từ GitHub, không nhận thẳng tệp zip.
-
-1. Tạo tài khoản ở https://github.com, bấm **New repository**, đặt tên `nguoi-giu-den`, tích **Add a README file**, bấm **Create repository**.
-2. Trong kho vừa tạo, bấm **Add file → Upload files**, kéo vào bốn tệp: `index.html`, `server.js`, `package.json`, `package-lock.json`. Bấm **Commit changes**.
-3. Vào https://render.com, đăng ký bằng tài khoản GitHub, chọn **New → Web Service**, chọn kho `nguoi-giu-den`.
-4. Điền Language `Node`, Build Command `npm install`, Start Command `npm start`, Instance Type **Free**. Bấm nút tạo dịch vụ.
-5. Chờ báo Live. Đường dẫn dạng `https://ten-cua-ban.onrender.com` là link gửi cho mọi người.
+Dịch vụ `nguoi-giu-den`, gói miễn phí, vùng Singapore, lấy mã từ nhánh `main` của kho GitHub `nguoi-giu-den`.
 
 Gói miễn phí ngủ sau 15 phút không ai chơi, người mở đầu tiên chờ khoảng một phút. Mỗi tháng có 750 giờ chạy. Khi máy chủ khởi động lại, bảng xếp hạng bị xóa; nhân vật vẫn còn vì lưu trong trình duyệt từng người.
-Muốn cập nhật game: tải `index.html` mới lên đè trong GitHub, Render tự chạy bản mới.
-Mang nhân vật cũ sang link mới: Cài đặt → Mã bản lưu, chép ở bản cũ rồi dán vào bản mới.
+Mang nhân vật từ bản khác sang: Cài đặt → Mã bản lưu, chép ở bản cũ rồi dán vào bản mới.
 
 | Biến | Ý nghĩa | Mặc định |
 |---|---|---|
