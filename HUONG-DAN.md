@@ -60,6 +60,15 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 
 Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện chính. Rương nằm cả trên các bệ tầng cao: nhảy đôi để leo, máy quay sẽ dâng theo. Nút Menu mở Mục lục; vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
 
+**Học trò (từ cấp 50):** Menu → Nhân vật → Học trò. Có sáu đứa để nhận, lên tới cấp 300 nhưng không vượt cấp của bạn.
+- Bốn lệnh: Đi theo, Xông lên, Bảo vệ (đỡ giùm 20% sát thương), Ở nhà. Bấm tên trò ở góc trái để đổi nhanh.
+- Trò có máu và thể lực riêng. Hết máu thì ngất 25 giây; bạn ăn bánh nếp là nó khỏe lại theo.
+- Tiềm năng: mỗi cấp 3 điểm vào Sức đánh, Máu, Giáp, Chí mạng. Bật Tự cộng nếu không muốn bấm tay.
+- Đồ: trò mặc đủ 8 món. Trong Hành trang, chọn một món rồi bấm Cho trò.
+- Chiêu mở ở cấp 20, 50, 80, 150. Ba chiêu sau đổi được bằng 20 tinh hoa.
+- **Hợp Đèn** (trò cấp 30, phím O hoặc nút Hợp): trò nhập vào bạn, tăng sức đánh và máu trong 60 giây. Gom 20 mảnh Khuyên Đèn từ trùm thì không giới hạn thời gian.
+- **Kén Đèn** rơi từ trùm, ấp 3 giờ thì trò lên bậc Sáng Dạ rồi Đèn Trời.
+
 ## Giới hạn cần biết
 
 - Sát thương và cấp do máy người chơi tự báo, máy chủ chỉ chặn giá trị vô lý. Hợp để chơi với bạn bè, chưa chống được gian lận.
