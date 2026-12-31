@@ -47,7 +47,7 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 | 100–150 | Tông sư | 85–170 |
 | 150–200 | Truyền thuyết | 170–260 |
 
-**Sau cấp 200:** ba vùng cuối (Bãi Đất Sét, Xóm Lò Gốm, Lò Bầu) lớn theo bạn, không có trần, đồ rơi ở đó cũng lên theo. Mỗi cấp trên 200 cho một ngọn đèn để thắp lên Cây Đèn (Menu → Nhân vật → Cây Đèn); thu lại miễn phí lúc nào cũng được.
+**Sau cấp 200:** ba vùng cuối (Bãi Đất Sét, Xóm Lò Gốm, Lò Bầu) lớn theo bạn, không có trần, đồ rơi ở đó cũng lên theo. Mỗi cấp trên 200 cho một ngọn đèn để thắp lên Cây Đèn (Menu → Nhân vật → Cảnh giới → Cây Đèn); thu lại miễn phí lúc nào cũng được.
 
 **Bãi quái:** mỗi vùng hoang rộng 7.420 bước vẽ, chia năm bãi: Bãi Ngoài, Bãi Giữa, Bãi Chung, Bãi Sâu, Bãi Tinh Anh. Mỗi bãi 8 con. Càng vào sâu quái càng cao cấp (thêm 0 đến 3 cấp) và càng nhiều kinh nghiệm; Bãi Tinh Anh hay có con phát sáng. Mỗi con có chỗ đứng riêng, đuổi hụt thì tự về, hạ xong khoảng 4–5 giây thì hồi lại đúng chỗ. Đầu bãi có biển gỗ ghi tên quái và cấp.
 
@@ -55,13 +55,13 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 
 **Thủ lĩnh:** hạ đủ 40 quái ở một vùng hoang thì con đầu đàn ra mặt. Nó giậm đất thành ba vạch báo, né ra là không sao. Hạ được thì có tinh hoa, sao và ít nhất hai món đồ tốt.
 
-**Thương nhân ẩn:** có bốn người bán đồ quý và cải trang VIP, chỉ nhận Đồng Điếu (rơi từ quái phát sáng, thủ lĩnh, trùm và rương). Bà Hàng Nước dọn quán lúc đêm xuống; Lái Buôn Ghe Ma mỗi giờ đổi một vùng, đứng trên bệ cao nhất; Ông Lão Gốc Đa hiện ra khi chuỗi hạ quái đạt 100; Cậu Ấm Rơi Đèn tới khi bạn mở hết rương trong vùng. Gợi ý nằm ở Menu, Hoạt động, Tin đồn.
+**Thương nhân ẩn:** có bốn người bán đồ quý và cải trang VIP, chỉ nhận Đồng Điếu (rơi từ quái phát sáng, thủ lĩnh, trùm và rương). Bà Hàng Nước dọn quán lúc đêm xuống; Lái Buôn Ghe Ma mỗi giờ đổi một vùng, đứng trên bệ cao nhất; Ông Lão Gốc Đa hiện ra khi chuỗi hạ quái đạt 100; Cậu Ấm Rơi Đèn tới khi bạn mở hết rương trong vùng. Chỗ đứng giờ này ghi ở cuối trang Bản đồ.
 
 **Chuỗi hạ quái:** hạ liên tục, mỗi con cách nhau không quá 10 giây, thì chuỗi dài ra. Các mốc 10, 25, 50, 100, 200, 400 con cho kinh nghiệm và xu tăng dần từ 5% lên 30%, kèm sao. Về làng thì chuỗi được giữ nguyên.
 
 **Thẻ đồ tốt hơn:** nhặt được món mạnh hơn món đang mặc thì hiện thẻ có nút Mặc. Bật Tự đeo trong túi đồ thì không hỏi nữa.
 
-**Thẻ quái:** 75 loài, mỗi loài một thẻ (Menu → Trang bị → Thẻ quái). Gom 1, 4, 10 thẻ cùng loài thì được 1, 2, 3 sao, mỗi sao cộng một chỉ số nhỏ. Hạ 220 con mà chưa rơi thì con đó chắc chắn rơi.
+**Thẻ quái:** 75 loài, mỗi loài một thẻ (Menu → Hoạt động → Thành tựu → Thẻ quái). Gom 1, 4, 10 thẻ cùng loài thì được 1, 2, 3 sao, mỗi sao cộng một chỉ số nhỏ. Hạ 220 con mà chưa rơi thì con đó chắc chắn rơi.
 
 Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện chính. Rương nằm cả trên các bệ tầng cao: nhảy đôi để leo, máy quay sẽ dâng theo. Trong các trang đầy đủ: vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
 
@@ -83,12 +83,14 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 - **Đổi khu:** mỗi vùng có 5 khu, đổi ở đầu trang Bản đồ. Chỉ thấy người chơi cùng khu.
 - **Trùm lang thang** (từ cấp 10): mười phút một con, ở lại tám phút. Bấm dòng báo ở góc phải để bay tới. Người có cùng các vùng đã mở và gần cấp nhau sẽ được báo cùng một chỗ. Ai đứng cùng khu thì đánh chung một con, góp từ 2% máu trở lên là có thưởng.
 - **Đài Cao** (từ cấp 20): đấu xếp hạng từ 1000 lên 1, mỗi ngày 10 trận, thưởng theo hạng mỗi ngày. Đối thủ do máy dựng.
-- **Bảy Giọt Sáng:** gom đủ bảy màu rồi mở Hoạt động, mục Ước nguyện, xin Ông Trăng một trong năm điều. Ba giọt thừa đổi được một giọt thiếu.
 - **Bừng Đèn** (từ cấp 40, phím B): biến hình 40 giây, tăng 15%, 22% hoặc 30% sức đánh và máu theo bậc cấp 40, 100, 180.
 - **Nét vẽ tay, chibi tách bộ phận**: đầu, thân, lưng, tay, chân, vũ khí là các tờ hình rời ghép quanh khớp, nên chạy nhảy mượt hơn.
 - **Menu ngăn kéo**: nút Menu mở một ngăn ở bên trái, trận đấu vẫn chạy ở bên phải. Năm thẻ: Nhiệm vụ, Hành trang, Kỹ năng, Cộng đồng, Chức năng. Chạm một dòng thì các nút của dòng đó hiện ở dưới. Các trang đầy đủ nằm trong thẻ Chức năng.
 - **Mục tiêu**: vòng vàng dưới chân quái là con đang nhắm. Chạm hoặc bấm chuột vào quái để khóa (vòng đỏ) và tự chạy tới đánh. Phím `Z` đổi mục tiêu.
-- **Menu gọn**: các trò phụ (vườn, bếp, đua ghe, ô ăn quan, nặn gốm, đố đèn, nhà, sổ tay...) đã bỏ hẳn khỏi game. Bản lưu cũ vẫn chơi được, danh hiệu và chỉ số đã nhận từ các trò đó vẫn giữ.
+- **Menu gọn**: còn 18 mục. Các mục trùng nhau thành thẻ con ở đầu trang: Hành trang có Túi đồ, Bộ đồ, Khảm ngọc, Cổ vật; Cải trang có Trang phục; Cánh và thú có Cánh, Thú cưỡi, Linh thú; Sự kiện có Lễ hội; Thành tựu có Phần thưởng, Danh hiệu, Thẻ quái; Phó bản có Vực Đèn Tắt và Ải Đỏ; Đấu trường có Đài Cao và Đại Hội Đèn; Phường có Hội đèn. Tin đồn và Ước nguyện đã bỏ: Giọt Sáng còn giữ được đổi thành sao đèn (mỗi giọt 3 sao), chỉ số đã ước vẫn còn, chỗ đứng của thương nhân ẩn ghi ở cuối trang Bản đồ.
+- **Phong cách tranh Đông Hồ**: nền giấy điệp có vệt chổi, màu son, vàng hòe, chàm, xanh lá, mảng phẳng và viền mực đậm. Hình phẳng nên máy cũng nhẹ hơn.
+- **Truyện viết lại**: lời ngắn hơn, mười bốn hồi nối nhau bằng một câu hỏi: ai in những mảnh tranh có dòng "Giữ nguyên thì không mất". Xem lại ở Nhiệm vụ → Truyện.
+- **Điều khiển**: bấm nút Đánh sớm một chút vẫn được nhớ; cần gạt nhận từ lúc nhích nhẹ, chạy và quay đầu nhanh hơn.
 - **Tặng quà** người chơi khác nay dùng bánh nếp, mua ở Cô Hàng Xén.
 - **Sắp mở** trong trang Nhiệm vụ cho biết cấp tới sẽ mở thứ gì.
 
