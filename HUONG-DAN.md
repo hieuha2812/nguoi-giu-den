@@ -88,6 +88,11 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 - **Menu ngăn kéo**: nút Menu mở một ngăn ở bên trái, trận đấu vẫn chạy ở bên phải. Năm thẻ: Nhiệm vụ, Hành trang, Kỹ năng, Cộng đồng, Chức năng. Chạm một dòng thì các nút của dòng đó hiện ở dưới. Các trang đầy đủ nằm trong thẻ Chức năng.
 - **Mục tiêu**: vòng vàng dưới chân quái là con đang nhắm. Chạm hoặc bấm chuột vào quái để khóa (vòng đỏ) và tự chạy tới đánh. Phím `Z` đổi mục tiêu.
 - **Menu gọn**: còn 18 mục. Các mục trùng nhau thành thẻ con ở đầu trang: Hành trang có Túi đồ, Bộ đồ, Khảm ngọc, Cổ vật; Cải trang có Trang phục; Cánh và thú có Cánh, Thú cưỡi, Linh thú; Sự kiện có Lễ hội; Thành tựu có Phần thưởng, Danh hiệu, Thẻ quái; Phó bản có Vực Đèn Tắt và Ải Đỏ; Đấu trường có Đài Cao và Đại Hội Đèn; Phường có Hội đèn. Tin đồn và Ước nguyện đã bỏ: Giọt Sáng còn giữ được đổi thành sao đèn (mỗi giọt 3 sao), chỉ số đã ước vẫn còn, chỗ đứng của thương nhân ẩn ghi ở cuối trang Bản đồ.
+- **Phím tắt**: B là Bừng Đèn, I là Túi đồ, M là Bản đồ.
+- **Nút "Tới <vùng>"**: từ việc thứ hai, nhận việc xong là đi thẳng tới vùng cần đến được.
+- **Mũi tên trong trận trùm**: khi trùm được che kín, mũi tên chỉ chỗ phải tới (chuông, đĩa nhẹ, bọt khí, ô giấy trắng...).
+- **Món đã khóa không bao giờ bị tự bán**, kể cả lúc túi đầy.
+- **Trang Truyện** chỉ hiện câu hỏi của hồi đang đi; đi hết hồi mới hiện lời kể.
 - **Phong cách tranh Đông Hồ**: nền giấy điệp có vệt chổi, màu son, vàng hòe, chàm, xanh lá, mảng phẳng và viền mực đậm. Hình phẳng nên máy cũng nhẹ hơn.
 - **Truyện viết lại**: lời ngắn hơn, mười bốn hồi nối nhau bằng một câu hỏi: ai in những mảnh tranh có dòng "Giữ nguyên thì không mất". Xem lại ở Nhiệm vụ → Truyện.
 - **Điều khiển**: bấm nút Đánh sớm một chút vẫn được nhớ; cần gạt nhận từ lúc nhích nhẹ, chạy và quay đầu nhanh hơn.
