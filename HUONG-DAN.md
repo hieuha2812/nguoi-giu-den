@@ -49,6 +49,10 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 
 **Sau cấp 200:** ba vùng cuối (Bãi Đất Sét, Xóm Lò Gốm, Lò Bầu) lớn theo bạn, không có trần, đồ rơi ở đó cũng lên theo. Mỗi cấp trên 200 cho một ngọn đèn để thắp lên Cây Đèn (Menu → Nhân vật → Cây Đèn); thu lại miễn phí lúc nào cũng được.
 
+**Bãi quái:** mỗi vùng hoang rộng 7.420 bước vẽ, chia năm bãi: Bãi Ngoài, Bãi Giữa, Bãi Chung, Bãi Sâu, Bãi Tinh Anh. Mỗi bãi 8 con. Càng vào sâu quái càng cao cấp (thêm 0 đến 3 cấp) và càng nhiều kinh nghiệm; Bãi Tinh Anh hay có con phát sáng. Mỗi con có chỗ đứng riêng, đuổi hụt thì tự về, hạ xong khoảng 4–5 giây thì hồi lại đúng chỗ. Đầu bãi có biển gỗ ghi tên quái và cấp.
+
+**Trạm nghỉ:** nằm giữa Bãi Chung và Bãi Sâu. Quái không tự tấn công người đứng ở đây. Đứng đó thì hồi máu và dầu. Đã thắp đèn của vùng thì đi nhanh tới trạm được từ Bản đồ → Bãi quái.
+
 **Thủ lĩnh:** hạ đủ 40 quái ở một vùng hoang thì con đầu đàn ra mặt. Nó giậm đất thành ba vạch báo, né ra là không sao. Hạ được thì có tinh hoa, sao và ít nhất hai món đồ tốt.
 
 **Thương nhân ẩn:** có bốn người bán đồ quý và cải trang VIP, chỉ nhận Đồng Điếu (rơi từ quái phát sáng, thủ lĩnh, trùm và rương). Bà Hàng Nước dọn quán lúc đêm xuống; Lái Buôn Ghe Ma mỗi giờ đổi một vùng, đứng trên bệ cao nhất; Ông Lão Gốc Đa hiện ra khi chuỗi hạ quái đạt 100; Cậu Ấm Rơi Đèn tới khi bạn mở hết rương trong vùng. Gợi ý nằm ở Menu, Hoạt động, Tin đồn.
@@ -59,7 +63,7 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 
 **Thẻ quái:** 75 loài, mỗi loài một thẻ (Menu → Trang bị → Thẻ quái). Gom 1, 4, 10 thẻ cùng loài thì được 1, 2, 3 sao, mỗi sao cộng một chỉ số nhỏ. Hạ 220 con mà chưa rơi thì con đó chắc chắn rơi.
 
-Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện chính. Rương nằm cả trên các bệ tầng cao: nhảy đôi để leo, máy quay sẽ dâng theo. Nút Menu mở Mục lục; vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
+Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện chính. Rương nằm cả trên các bệ tầng cao: nhảy đôi để leo, máy quay sẽ dâng theo. Trong các trang đầy đủ: vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
 
 **Học trò (từ cấp 50):** Menu → Nhân vật → Học trò. Có sáu đứa để nhận, lên tới cấp 300 nhưng không vượt cấp của bạn.
 - Bốn lệnh: Đi theo, Xông lên, Bảo vệ (đỡ giùm 20% sát thương), Ở nhà. Bấm tên trò ở góc trái để đổi nhanh.
@@ -81,8 +85,12 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 - **Đài Cao** (từ cấp 20): đấu xếp hạng từ 1000 lên 1, mỗi ngày 10 trận, thưởng theo hạng mỗi ngày. Đối thủ do máy dựng.
 - **Bảy Giọt Sáng:** gom đủ bảy màu rồi mở Hoạt động, mục Ước nguyện, xin Ông Trăng một trong năm điều. Ba giọt thừa đổi được một giọt thiếu.
 - **Bừng Đèn** (từ cấp 40, phím B): biến hình 40 giây, tăng 15%, 22% hoặc 30% sức đánh và máu theo bậc cấp 40, 100, 180.
-- **Nét vẽ tay, chibi tách bộ phận**: đầu, thân, lưng, tay, chân, vũ khí là các tờ hình rời ghép quanh khớp, nên chạy nhảy mượt hơn. Kiểu hạt vuông **Nét điểm ảnh** nay tắt sẵn, ai thích thì bật lại ở Cài đặt.
-- **Mục phụ trong menu** cũng bật tắt ở Cài đặt. Vườn, bếp, đua ghe, ô ăn quan, nặn gốm, đố đèn, nhà, sổ tay... đang ẩn, dữ liệu vẫn còn nguyên.
+- **Nét vẽ tay, chibi tách bộ phận**: đầu, thân, lưng, tay, chân, vũ khí là các tờ hình rời ghép quanh khớp, nên chạy nhảy mượt hơn.
+- **Menu ngăn kéo**: nút Menu mở một ngăn ở bên trái, trận đấu vẫn chạy ở bên phải. Năm thẻ: Nhiệm vụ, Hành trang, Kỹ năng, Cộng đồng, Chức năng. Chạm một dòng thì các nút của dòng đó hiện ở dưới. Các trang đầy đủ nằm trong thẻ Chức năng.
+- **Mục tiêu**: vòng vàng dưới chân quái là con đang nhắm. Chạm hoặc bấm chuột vào quái để khóa (vòng đỏ) và tự chạy tới đánh. Phím `Z` đổi mục tiêu.
+- **Menu gọn**: các trò phụ (vườn, bếp, đua ghe, ô ăn quan, nặn gốm, đố đèn, nhà, sổ tay...) đã bỏ hẳn khỏi game. Bản lưu cũ vẫn chơi được, danh hiệu và chỉ số đã nhận từ các trò đó vẫn giữ.
+- **Tặng quà** người chơi khác nay dùng bánh nếp, mua ở Cô Hàng Xén.
+- **Sắp mở** trong trang Nhiệm vụ cho biết cấp tới sẽ mở thứ gì.
 
 **Phường, chợ ký gửi, cờ chiến** (Menu → Cộng đồng, cần máy chủ chơi chung):
 - **Phường:** lập phường hết 20.000 xu, tối đa 30 người, người khác gửi đơn thì phường trưởng duyệt. Mỗi công góp giá 1.000 xu, mỗi ngày 50 công. Có mười bậc, mỗi bậc thêm 1% kinh nghiệm và xu từ quái. Hạ quái chung theo tuần thì có thưởng.
