@@ -65,23 +65,23 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 
 Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện chính. Rương nằm cả trên các bệ tầng cao: nhảy đôi để leo, máy quay sẽ dâng theo. Trong các trang đầy đủ: vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
 
-**Học trò (từ cấp 50):** Menu → Học trò. Có sáu đứa để nhận, lên tới cấp 300 nhưng không vượt cấp của bạn.
+**Học trò (từ cấp 50):** Menu → Học trò, hoặc phím H. Có sáu đứa để nhận, lên tới cấp 300 nhưng không vượt cấp của bạn. Trang có ba thẻ: Trò, Đồ và chiêu, Nuôi lớn.
 - Bốn lệnh: Đi theo, Xông lên, Bảo vệ (đỡ giùm 20% sát thương), Ở nhà. Bấm tên trò ở góc trái để đổi nhanh.
 - Trò có máu và thể lực riêng. Hết máu thì ngất 25 giây; bạn ăn bánh nếp là nó khỏe lại theo.
 - Tiềm năng: mỗi cấp 3 điểm vào Sức đánh, Máu, Giáp, Chí mạng. Bật Tự cộng nếu không muốn bấm tay.
 - Đồ: trò mặc đủ 8 món. Trong Hành trang, chọn một món rồi bấm Cho trò.
-- Chiêu mở ở cấp 20, 50, 80, 150. Ba chiêu sau đổi được bằng 20 tinh hoa.
+- Bốn chiêu mở khi **sức mạnh** của trò đạt 150 nghìn, 2 triệu, 10 triệu và 80 triệu. Mỗi chiêu có 7 cấp, nâng bằng tinh hoa; thẻ chiêu ghi rõ cấp sau được thêm gì. Ba chiêu sau đổi kiểu được bằng 20 tinh hoa, cấp chiêu giữ nguyên.
+- **Cải trang của trò có chỉ số**: sáu bộ ở Cậu Thợ May cho thêm sức đánh, máu, giảm sát thương hoặc chí mạng, bộ đắt hơn thì mạnh hơn. Chỉ tính bộ đang mặc. Mượn bộ của bạn thì được 3% sức đánh và máu, riêng bộ mua bằng Kim Đăng chỉ để đẹp.
+- Trò tự tìm quái, nhảy lên bệ, ưu tiên con bạn đang khóa và trùm. Bị kẹt thì vọt tới chỗ quái, gần ngất thì lùi về sau lưng bạn cho khỏe lại.
 - **Hợp Đèn** (trò cấp 30, phím O hoặc nút Hợp): trò nhập vào bạn, tăng sức đánh và máu trong 60 giây. Gom 20 mảnh Khuyên Đèn từ trùm thì không giới hạn thời gian.
 - **Kén Đèn** rơi từ trùm, ấp 3 giờ thì trò lên bậc Sáng Dạ rồi Đèn Trời.
-- **Tháp Học Trò:** trò tự lên đài 100 tầng, bạn đứng ngoài cổ vũ ba lần mỗi trận. Qua tầng nào lần đầu thì có thưởng tầng đó.
-- **Đấu trò:** cho trò thi tài với học trò của người chơi đang ở cùng vùng. Đấu cho vui, không mất gì.
-- **Thân thiết:** mười bậc, mỗi bậc trò mạnh thêm 1%. Tăng khi cho ăn, cùng hạ trùm, thắng ở tháp và xoa đầu mỗi ngày.
+- **Thân thiết:** mười bậc, mỗi bậc trò mạnh thêm 1%. Tăng khi cho ăn, cùng hạ trùm và xoa đầu mỗi ngày.
 - Trò ở nhà thì học nhanh gấp 1,6 lần.
 
 **Sức mạnh, đổi khu, trùm lang thang, điều ước:**
 - **Sức mạnh** ở góc trái là tổng kinh nghiệm cả đời.
 - **Đổi khu:** mỗi vùng có 5 khu, đổi ở đầu trang Bản đồ. Chỉ thấy người chơi cùng khu.
-- **Trùm lang thang** (từ cấp 10): mười phút một con, ở lại tám phút. Bấm dòng báo ở góc phải để bay tới. Người có cùng các vùng đã mở và gần cấp nhau sẽ được báo cùng một chỗ. Ai đứng cùng khu thì đánh chung một con, góp từ 2% máu trở lên là có thưởng.
+- **Trùm lang thang** (từ cấp 10): mười phút một con, ở lại tám phút. Có dải chữ chạy ngang dưới đáy màn báo tên và chỗ đứng, chạm vào để bay tới; trang Bản đồ cũng có nút Bay tới. Người có cùng các vùng đã mở và gần cấp nhau sẽ được báo cùng một chỗ. Ai đứng cùng khu thì đánh chung một con, góp từ 2% máu trở lên là có thưởng.
 - **Đài Cao** (từ cấp 20): đấu xếp hạng từ 1000 lên 1, mỗi ngày 10 trận, thưởng theo hạng mỗi ngày. Đối thủ do máy dựng.
 - **Bừng Đèn** (từ cấp 40, phím B): biến hình 40 giây, tăng 15%, 22% hoặc 30% sức đánh và máu theo bậc cấp 40, 100, 180.
 - **Nét vẽ tay, chibi tách bộ phận**: đầu, thân, lưng, tay, chân, vũ khí là các tờ hình rời ghép quanh khớp, nên chạy nhảy mượt hơn.
@@ -90,7 +90,8 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 - **Thẻ con ở đầu trang**: Hành trang có Túi đồ, Bộ đồ, Khảm ngọc; Cải trang có Trang phục; Cánh và thú có Cánh, Thú cưỡi, Linh thú; Sự kiện có Lễ hội; Thành tựu có Phần thưởng, Danh hiệu; Phường có Chợ ký gửi.
 - **Cụm nút**: nút Đánh ở góc, bốn chiêu xếp vòng cung quanh nó, nhảy và lăn nằm sát nút Đánh, hàng nhỏ phía trên là bánh, dầu và thú cưỡi.
 - **Chọn cảnh giới để đeo** (Menu → Cảnh giới): đeo vòng sáng của bất kỳ bậc nào đã đạt, ẩn hẳn, hoặc để theo bậc cao nhất. Chỉ số luôn tính theo bậc cao nhất.
-- **Phím tắt**: B là Bừng Đèn, I là Túi đồ, M là Bản đồ.
+- **Qua vùng không cần bấm nút**: giữ cần chạy (hoặc phím A D) tới mép là sang vùng kế. Đứng yên gần mép hay đang bật Tự đánh thì không bị qua nhầm. Đang đánh dở trùm thì giữ thêm khoảng một giây rưỡi.
+- **Phím tắt** ghi ngay trên nút: I Túi đồ, C Nhân vật, M Bản đồ, N Nhiệm vụ, H Học trò, V Kỹ năng, X Cải trang, U Cánh và thú, B Bừng Đèn, Esc Menu.
 - **Nút "Tới <vùng>"**: từ việc thứ hai, nhận việc xong là đi thẳng tới vùng cần đến được.
 - **Mũi tên trong trận trùm**: khi trùm được che kín, mũi tên chỉ chỗ phải tới (chuông, đĩa nhẹ, bọt khí, ô giấy trắng...).
 - **Món đã khóa không bao giờ bị tự bán**, kể cả lúc túi đầy.
@@ -106,6 +107,8 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 - **Trùm phường:** mỗi ngày một con, mỗi người đánh ba lượt, máu trùm trừ chung cho cả phường. Góp từ 20 điểm thì được thưởng khi trùm gục.
 - **Kênh nhắn:** nút Chung / Phường cạnh ô chat để đổi kênh.
 - **Chợ ký gửi:** gửi tối đa 6 món, tự đặt giá bằng xu, chợ giữ 5%. Ba ngày không ai mua thì món về lại túi. Bán được lúc bạn vắng mặt thì lần vào sau nhận xu.
+
+**Đã bỏ ở đợt 83**: Tháp Học Trò và Đấu trò. Mỗi tầng đã qua đổi thành 6 tinh hoa, nhận một lần ở thẻ hiện ra khi vào game.
 
 **Đã bỏ ở đợt 82** để game gọn và nhẹ: Cây Quả Đèn, Cổ vật, Thẻ quái, Ải Đỏ, Đại Hội Đèn, Cờ chiến, hội đèn, lửa trại, nhảy sạp, kéo búa bao, kéo co, thi chạy, cưỡi chung. Công sức cũ được đổi thành xu, sao đèn và tinh hoa: lần vào đầu tiên có thẻ **Đổi lại công sức cũ** để nhận. Phần sức mạnh trước nằm ở Ải Đỏ nay tự có theo cấp.
 
