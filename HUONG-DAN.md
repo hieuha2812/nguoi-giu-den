@@ -47,7 +47,7 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 | 100–150 | Tông sư | 85–170 |
 | 150–200 | Truyền thuyết | 170–260 |
 
-**Sau cấp 200:** ba vùng cuối (Bãi Đất Sét, Xóm Lò Gốm, Lò Bầu) lớn theo bạn, không có trần, đồ rơi ở đó cũng lên theo. Mỗi cấp trên 200 cho một ngọn đèn để thắp lên Cây Đèn (Menu → Nhân vật → Cảnh giới → Cây Đèn); thu lại miễn phí lúc nào cũng được.
+**Sau cấp 200:** ba vùng cuối (Bãi Đất Sét, Xóm Lò Gốm, Lò Bầu) lớn theo bạn, không có trần, đồ rơi ở đó cũng lên theo. Mỗi cấp trên 200 cho một ngọn đèn để thắp lên Cây Đèn (Menu → Cảnh giới → Cây Đèn); thu lại miễn phí lúc nào cũng được.
 
 **Bãi quái:** mỗi vùng hoang rộng 7.420 bước vẽ, chia năm bãi: Bãi Ngoài, Bãi Giữa, Bãi Chung, Bãi Sâu, Bãi Tinh Anh. Mỗi bãi 8 con. Càng vào sâu quái càng cao cấp (thêm 0 đến 3 cấp) và càng nhiều kinh nghiệm; Bãi Tinh Anh hay có con phát sáng. Mỗi con có chỗ đứng riêng, đuổi hụt thì tự về, hạ xong khoảng 4–5 giây thì hồi lại đúng chỗ. Đầu bãi có biển gỗ ghi tên quái và cấp.
 
@@ -61,11 +61,11 @@ Game chỉ còn một mức chơi chung cho mọi người. Quái ở vùng đú
 
 **Thẻ đồ tốt hơn:** nhặt được món mạnh hơn món đang mặc thì hiện thẻ có nút Mặc. Bật Tự đeo trong túi đồ thì không hỏi nữa.
 
-**Thẻ quái:** 75 loài, mỗi loài một thẻ (Menu → Hoạt động → Thành tựu → Thẻ quái). Gom 1, 4, 10 thẻ cùng loài thì được 1, 2, 3 sao, mỗi sao cộng một chỉ số nhỏ. Hạ 220 con mà chưa rơi thì con đó chắc chắn rơi.
+**Chỉ số từ thẻ quái cũ:** tính năng thẻ đã bỏ, phần chỉ số bạn đã gom được vẫn cộng như trước.
 
 Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện chính. Rương nằm cả trên các bệ tầng cao: nhảy đôi để leo, máy quay sẽ dâng theo. Trong các trang đầy đủ: vuốt ngang hoặc bấm phím `[` `]` để đổi mục trong cùng nhóm.
 
-**Học trò (từ cấp 50):** Menu → Nhân vật → Học trò. Có sáu đứa để nhận, lên tới cấp 300 nhưng không vượt cấp của bạn.
+**Học trò (từ cấp 50):** Menu → Học trò. Có sáu đứa để nhận, lên tới cấp 300 nhưng không vượt cấp của bạn.
 - Bốn lệnh: Đi theo, Xông lên, Bảo vệ (đỡ giùm 20% sát thương), Ở nhà. Bấm tên trò ở góc trái để đổi nhanh.
 - Trò có máu và thể lực riêng. Hết máu thì ngất 25 giây; bạn ăn bánh nếp là nó khỏe lại theo.
 - Tiềm năng: mỗi cấp 3 điểm vào Sức đánh, Máu, Giáp, Chí mạng. Bật Tự cộng nếu không muốn bấm tay.
@@ -85,9 +85,11 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 - **Đài Cao** (từ cấp 20): đấu xếp hạng từ 1000 lên 1, mỗi ngày 10 trận, thưởng theo hạng mỗi ngày. Đối thủ do máy dựng.
 - **Bừng Đèn** (từ cấp 40, phím B): biến hình 40 giây, tăng 15%, 22% hoặc 30% sức đánh và máu theo bậc cấp 40, 100, 180.
 - **Nét vẽ tay, chibi tách bộ phận**: đầu, thân, lưng, tay, chân, vũ khí là các tờ hình rời ghép quanh khớp, nên chạy nhảy mượt hơn.
-- **Menu ngăn kéo**: nút Menu mở một ngăn ở bên trái, trận đấu vẫn chạy ở bên phải. Năm thẻ: Nhiệm vụ, Hành trang, Kỹ năng, Cộng đồng, Chức năng. Chạm một dòng thì các nút của dòng đó hiện ở dưới. Các trang đầy đủ nằm trong thẻ Chức năng.
+- **Menu một chạm**: nút Menu (hoặc phím Esc) mở lưới 16 ô lớn, chạm một ô là vào thẳng trang. Trong mọi trang, nút **‹ Menu** ở góc trái đưa về lưới, nút X về trận.
 - **Mục tiêu**: vòng vàng dưới chân quái là con đang nhắm. Chạm hoặc bấm chuột vào quái để khóa (vòng đỏ) và tự chạy tới đánh. Phím `Z` đổi mục tiêu.
-- **Menu gọn**: còn 18 mục. Các mục trùng nhau thành thẻ con ở đầu trang: Hành trang có Túi đồ, Bộ đồ, Khảm ngọc, Cổ vật; Cải trang có Trang phục; Cánh và thú có Cánh, Thú cưỡi, Linh thú; Sự kiện có Lễ hội; Thành tựu có Phần thưởng, Danh hiệu, Thẻ quái; Phó bản có Vực Đèn Tắt và Ải Đỏ; Đấu trường có Đài Cao và Đại Hội Đèn; Phường có Hội đèn. Tin đồn và Ước nguyện đã bỏ: Giọt Sáng còn giữ được đổi thành sao đèn (mỗi giọt 3 sao), chỉ số đã ước vẫn còn, chỗ đứng của thương nhân ẩn ghi ở cuối trang Bản đồ.
+- **Thẻ con ở đầu trang**: Hành trang có Túi đồ, Bộ đồ, Khảm ngọc; Cải trang có Trang phục; Cánh và thú có Cánh, Thú cưỡi, Linh thú; Sự kiện có Lễ hội; Thành tựu có Phần thưởng, Danh hiệu; Phường có Chợ ký gửi.
+- **Cụm nút**: nút Đánh ở góc, bốn chiêu xếp vòng cung quanh nó, nhảy và lăn nằm sát nút Đánh, hàng nhỏ phía trên là bánh, dầu và thú cưỡi.
+- **Chọn cảnh giới để đeo** (Menu → Cảnh giới): đeo vòng sáng của bất kỳ bậc nào đã đạt, ẩn hẳn, hoặc để theo bậc cao nhất. Chỉ số luôn tính theo bậc cao nhất.
 - **Phím tắt**: B là Bừng Đèn, I là Túi đồ, M là Bản đồ.
 - **Nút "Tới <vùng>"**: từ việc thứ hai, nhận việc xong là đi thẳng tới vùng cần đến được.
 - **Mũi tên trong trận trùm**: khi trùm được che kín, mũi tên chỉ chỗ phải tới (chuông, đĩa nhẹ, bọt khí, ô giấy trắng...).
@@ -99,18 +101,13 @@ Mảnh mộng rơi từ quái phát sáng và trùm sau khi bạn xong truyện 
 - **Tặng quà** người chơi khác nay dùng bánh nếp, mua ở Cô Hàng Xén.
 - **Sắp mở** trong trang Nhiệm vụ cho biết cấp tới sẽ mở thứ gì.
 
-**Phường, chợ ký gửi, cờ chiến** (Menu → Cộng đồng, cần máy chủ chơi chung):
+**Phường, chợ ký gửi** (Menu → Phường, cần máy chủ chơi chung):
 - **Phường:** lập phường hết 20.000 xu, tối đa 30 người, người khác gửi đơn thì phường trưởng duyệt. Mỗi công góp giá 1.000 xu, mỗi ngày 50 công. Có mười bậc, mỗi bậc thêm 1% kinh nghiệm và xu từ quái. Hạ quái chung theo tuần thì có thưởng.
 - **Trùm phường:** mỗi ngày một con, mỗi người đánh ba lượt, máu trùm trừ chung cho cả phường. Góp từ 20 điểm thì được thưởng khi trùm gục.
 - **Kênh nhắn:** nút Chung / Phường cạnh ô chat để đổi kênh.
 - **Chợ ký gửi:** gửi tối đa 6 món, tự đặt giá bằng xu, chợ giữ 5%. Ba ngày không ai mua thì món về lại túi. Bán được lúc bạn vắng mặt thì lần vào sau nhận xu.
-- **Cờ chiến** (cấp 20, ở trang Online): cắm cờ thì đánh nhau được ở vùng hoang với người cũng cắm cờ, lệch không quá 40 cấp. Cùng phường hoặc cùng tổ không trúng đòn nhau. Thua không mất gì.
 
-**Cây Quả Đèn** (Menu → Trang bị): ra quả theo giờ thật, kể cả lúc không chơi. Mỗi quả cho một bánh nếp và một bình dầu. Bón cây bằng xu để ra nhanh và giữ được nhiều hơn.
-
-**Đại Hội Đèn** (Hoạt động): nửa giờ một giải 16 võ sĩ, từ cấp 20. Ghi danh rồi cứ chơi tiếp, tới giờ máy chủ xếp cặp, thiếu người thì thêm võ sĩ máy. Bấm vào từng cặp để xem lại trận. Mỗi ngày nhận tối đa 10 lần thưởng. Máy chủ ngủ hay khởi động lại thì danh sách ghi danh mất, phải ghi lại.
-
-**Nút Cắm cờ** nằm cạnh nút Trò chuyện khi bạn ra vùng hoang (từ cấp 20). **Bảng xếp hạng** ở trang Online có thêm Cờ chiến, Đại Hội và Phường.
+**Đã bỏ ở đợt 82** để game gọn và nhẹ: Cây Quả Đèn, Cổ vật, Thẻ quái, Ải Đỏ, Đại Hội Đèn, Cờ chiến, hội đèn, lửa trại, nhảy sạp, kéo búa bao, kéo co, thi chạy, cưỡi chung. Công sức cũ được đổi thành xu, sao đèn và tinh hoa: lần vào đầu tiên có thẻ **Đổi lại công sức cũ** để nhận. Phần sức mạnh trước nằm ở Ải Đỏ nay tự có theo cấp.
 
 ## Kim Đăng: tiền phải nạp mới có
 
